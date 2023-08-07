@@ -1,0 +1,1 @@
+##### _Obliteration is in a WIP stage and currently can't play any games yet, remember to report any new [issues](https://github.com/obhq/obliteration/issues)!_
